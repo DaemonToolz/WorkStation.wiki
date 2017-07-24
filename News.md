@@ -1,5 +1,5 @@
-# Here will be all major news and updates
-
 ***
 
-Project Opening
+[24/07/2017] - Initial Commit / Project Opening
+
+***
