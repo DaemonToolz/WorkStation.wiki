@@ -1,0 +1,1 @@
+Project oriented towards educational and / or training purposes only
