@@ -4,8 +4,14 @@
 
 ## Prerequisites 
 ### Tools
+Visual Studio 2017 - Possibly Enterprise Edition
+ReSharper [Ultimate] is optionnal
+
 ### Branching
+Normally, the Dev Branch must be the development branch.
+
 ### Naming Convention
+Standard .NET Convention, most of the projects will use the namespace Workstation
 
 ## Global Structures
 ### Explanation
