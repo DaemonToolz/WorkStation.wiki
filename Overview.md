@@ -19,6 +19,7 @@ Workstation project is an open-source collaborative tool - developped first on e
 
 ### (Planned) Features
 * Information, document, project sharing via multiple platforms - Mobile / Browser / Application
-* Communications between users
-* Multi-users synchronization
-* Nicer UI
+* Communications between users (real-time // mailing)
+* One-time connected user, meaning the accounts should be connected once at the time (no duplicata).
+* Collaboration through versioning and so on.
+* Many others...
