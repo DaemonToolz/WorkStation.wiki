@@ -1,3 +1,6 @@
+### Version 0.1.3 
+Teams, Users, Projects, Tasks, File Management, Notification System, Basic mailing operational at minimal efficiency. Lots of information are still required to get a real working project.
+
 ### Version 0.1.2
 Client side improvements, mainly Layout display according to authorizations, notification center skeleton prepared. Several changes regarding the database organization may occur soon.
 
